@@ -9,3 +9,7 @@ This wiki is intended to detail decisions and help build out a road plan moving 
 
 ### Design Decisions
 * [Subdomain vs Subfolder](https://github.com/RockProfile/devfaq.com/wiki/Subdomain-vs-Subfolder)
+
+### User Contribution
+
+* [Contributing](https://github.com/RockProfile/devfaq.com/wiki/Contributing)
