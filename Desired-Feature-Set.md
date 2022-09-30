@@ -22,8 +22,8 @@ The following are the current planned widgets
 
 * Function/Class details
 * Blog/Article
-
-#### Function Details
+* Opensource project focus (to highlight interesting open source projects related to the site content)
+* Developer Biography
 
 ### Widget configuration
 
@@ -40,3 +40,12 @@ Admin and contributors would be able to edit content by specifying the date in t
 #### Non Admin/Contributor users and guests
 
 Non contributiong members and guests would only be able to see content using the calendar for the current day and previous days, any future days the content would have a coming soon type message or maybe a countdown.
+
+### Non Main Content Widgets
+
+The following widgets could be side bar content
+
+* Advertising (targetted only, i.e. only related services for example ide's, learning sites)
+* Calendar
+* Related content
+* Podcasts
