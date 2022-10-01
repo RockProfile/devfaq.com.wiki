@@ -12,4 +12,5 @@ This wiki is intended to detail decisions and help build out a road plan moving 
 
 ### User Contribution
 
+* [Testing](https://github.com/RockProfile/devfaq.com/wiki/Testing)
 * [Contributing](https://github.com/RockProfile/devfaq.com/wiki/Contributing)
