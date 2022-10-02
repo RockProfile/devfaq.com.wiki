@@ -13,5 +13,5 @@ This wiki is intended to detail decisions and help build out a road plan moving 
 ### User Contribution
 
 * [Setting up a dev environment](https://github.com/RockProfile/devfaq.com/wiki/Setting-Up-A-Dev-Environment)
-* [Testing](https://github.com/RockProfile/devfaq.com/wiki/Testing)
 * [Contributing](https://github.com/RockProfile/devfaq.com/wiki/Contributing)
+* [Testing](https://github.com/RockProfile/devfaq.com/wiki/Testing)
