@@ -37,7 +37,7 @@ PyCharm now has a Python interpreter based in a Docker container, we now have to
 * In the top right click "Edit COnfigurations"
 * Click the + symbol on the top left and select "Django Server"
 * Enter a name that represents the project (such as devfaq)
-* Enter 0.0.0.0 for host and 80 for port
+* Enter 0.0.0.0 for host and 8080 for port
 * Select run in browser and enter "http://dev-faq.com:8080/"
 * Enter "PYTHONUNBUFFERED=1;DJANGO_SETTINGS_MODULE=devfaq.settings" for environment variables
 * In python interpreter select the interpreter you created earlier, it should contain the name you gave it
@@ -63,6 +63,4 @@ If you do not have a container running and wish to enter a container without PyC
 
 ## To Note
 
-You may notice that we specified host as port 80 but in the browser section we entered 8080. 80 is a protected port on any operating system. To minimise differences between the docker container and how production is planned to be setup the code is set to run on port 80. The docker container aliases the port to port 8080 so that the operating system does not try to block this.
-
-When running the code you may also notice that the output states "Starting development server at http://0.0.0.0:80/". As far as the docker container is concerned this is correct, however, to access the site you should use http://dev-faq.com:8080 (or any subdomain).
+We are currently relying on the Django run server functionality, this will be changed in future to use nginx.
