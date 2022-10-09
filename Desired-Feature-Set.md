@@ -29,6 +29,8 @@ The following are the current planned widgets
 
 A widget can be assigned a specific day on a 1-1 basis. The content of the widget would have custom content for a given day that it would be active.
 
+The assigned widget for a day can be overridden so for example if Monday is usually an Open source profile it can be over ridden to be a different widget for that week.
+
 #### Widget Display
 
 In the event that a widget is not configured for the day, the previous days widget would be displayed (or at least the widget for the last day configured)
