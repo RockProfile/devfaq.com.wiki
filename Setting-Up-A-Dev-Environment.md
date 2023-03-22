@@ -11,6 +11,14 @@ It is beyond the scope of this article to teach you how to install Docker Deskto
 
 Simply download the latest [Docker Desktop](https://www.docker.com/products/docker-desktop/) for your operating system and follow the instructions.
 
+## Initialise Docker Images/Containers
+
+As PyCharm will run a custom command to enter the web container the command from the docker compose file is ignored, therefore to obtain a working container.
+
+To achieve this run the following command from the project root directory (where docker-compose.yaml is located)
+
+`docker-compose up`
+
 ## PyCharm
 
 I will assume that you have already cloned the repository and opened PyCharm.
@@ -34,7 +42,7 @@ I will assume that you have already cloned the repository and opened PyCharm.
 
 PyCharm now has a Python interpreter based in a Docker container, we now have to configure PyCharm to use it.
 
-* In the top right click "Edit COnfigurations"
+* In the top right click "Edit Configurations"
 * Click the + symbol on the top left and select "Django Server"
 * Enter a name that represents the project (such as devfaq)
 * Enter 0.0.0.0 for host and 8080 for port
@@ -59,7 +67,7 @@ From the terminal tab in pycharm run:
 
 As long as the container is still running you should now be presented with the command prompt from within the container.
 
-If you do not have a container running and wish to enter a container without PyCharm running or debugging the code you can simply enter the command `dockedr run -it dev_web /bin/sh`.
+If you do not have a container running and wish to enter a container without PyCharm running or debugging the code you can simply enter the command `docker run -it dev_web /bin/sh`.
 
 ## To Note
 
